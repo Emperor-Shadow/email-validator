@@ -21,7 +21,7 @@ def get_mx_record(domain: str):
 def smtp_check(email: str, mx_host: str) -> dict:
     try:
         with smtplib.SMTP(timeout=10) as smtp:
-            smtp.connect(mx_host, 25)
+            smtp.connect(mx_host, 587)
             smtp.helo("mail-validator.local")
             smtp.mail("verify@mail-validator.local")
             code, message = smtp.rcpt(email)
