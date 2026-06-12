@@ -2,14 +2,14 @@
   "version": 2,
   "builds": [
     {
-      "src": "api/validate.py",
+      "src": "validate.py",
       "use": "@vercel/python"
     }
   ],
   "routes": [
     {
       "src": "/validate",
-      "dest": "api/validate.py"
+      "dest": "validate.py"
     }
   ]
 }
